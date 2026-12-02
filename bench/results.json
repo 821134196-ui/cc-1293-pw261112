@@ -1,0 +1,334 @@
+{
+  "config": {
+    "n_segments": 4000,
+    "seg_len_bytes": 4096,
+    "total_mb": 15.62
+  },
+  "full_scan": {
+    "all_filled": {
+      "label": "全部按序填完",
+      "ordered": {
+        "reason": "end",
+        "delivered_bytes": 16384000,
+        "requested_bytes": 16384000,
+        "coverage_pct": 100.0,
+        "median_wall_us": 2642.03,
+        "min_wall_us": 2455.48,
+        "strategy": "ordered",
+        "record_visits": 4000,
+        "binary_comparisons": 0,
+        "locate_calls": 0,
+        "read_ops": 1,
+        "bytes_read": 16384000,
+        "runs_emitted": 1,
+        "holes_emitted": 0,
+        "elapsed_us": 2455.48
+      },
+      "sparse": {
+        "reason": "end",
+        "delivered_bytes": 16384000,
+        "requested_bytes": 16384000,
+        "coverage_pct": 100.0,
+        "median_wall_us": 3122.73,
+        "min_wall_us": 2945.33,
+        "strategy": "sparse",
+        "record_visits": 4000,
+        "binary_comparisons": 12,
+        "locate_calls": 1,
+        "read_ops": 1,
+        "bytes_read": 16384000,
+        "runs_emitted": 1,
+        "holes_emitted": 0,
+        "elapsed_us": 2945.327
+      }
+    },
+    "early_hole": {
+      "label": "队首附近一个未决定洞，其后已填",
+      "ordered": {
+        "reason": "pending",
+        "delivered_bytes": 1638400,
+        "requested_bytes": 16384000,
+        "coverage_pct": 10.0,
+        "median_wall_us": 190.57,
+        "min_wall_us": 163.35,
+        "strategy": "ordered",
+        "record_visits": 401,
+        "binary_comparisons": 0,
+        "locate_calls": 0,
+        "read_ops": 1,
+        "bytes_read": 1638400,
+        "runs_emitted": 1,
+        "holes_emitted": 1,
+        "elapsed_us": 163.691
+      },
+      "sparse": {
+        "reason": "pending",
+        "delivered_bytes": 16379904,
+        "requested_bytes": 16384000,
+        "coverage_pct": 99.97,
+        "median_wall_us": 3051.37,
+        "min_wall_us": 2713.01,
+        "strategy": "sparse",
+        "record_visits": 4000,
+        "binary_comparisons": 12,
+        "locate_calls": 1,
+        "read_ops": 2,
+        "bytes_read": 16379904,
+        "runs_emitted": 2,
+        "holes_emitted": 1,
+        "elapsed_us": 3051.372
+      }
+    },
+    "scattered_pending": {
+      "label": "12% 随机未决定洞（乱序/超时）",
+      "ordered": {
+        "reason": "pending",
+        "delivered_bytes": 4096,
+        "requested_bytes": 16384000,
+        "coverage_pct": 0.03,
+        "median_wall_us": 1.94,
+        "min_wall_us": 1.47,
+        "strategy": "ordered",
+        "record_visits": 2,
+        "binary_comparisons": 0,
+        "locate_calls": 0,
+        "read_ops": 1,
+        "bytes_read": 4096,
+        "runs_emitted": 1,
+        "holes_emitted": 1,
+        "elapsed_us": 1.733
+      },
+      "sparse": {
+        "reason": "pending",
+        "delivered_bytes": 14422016,
+        "requested_bytes": 16384000,
+        "coverage_pct": 88.03,
+        "median_wall_us": 3456.82,
+        "min_wall_us": 3071.86,
+        "strategy": "sparse",
+        "record_visits": 4000,
+        "binary_comparisons": 12,
+        "locate_calls": 1,
+        "read_ops": 416,
+        "bytes_read": 14422016,
+        "runs_emitted": 416,
+        "holes_emitted": 479,
+        "elapsed_us": 3087.499
+      }
+    },
+    "scattered_released": {
+      "label": "12% 随机已取消洞（决定洞）",
+      "ordered": {
+        "reason": "released",
+        "delivered_bytes": 4096,
+        "requested_bytes": 16384000,
+        "coverage_pct": 0.03,
+        "median_wall_us": 1.56,
+        "min_wall_us": 1.32,
+        "strategy": "ordered",
+        "record_visits": 2,
+        "binary_comparisons": 0,
+        "locate_calls": 0,
+        "read_ops": 1,
+        "bytes_read": 4096,
+        "runs_emitted": 1,
+        "holes_emitted": 1,
+        "elapsed_us": 1.565
+      },
+      "sparse": {
+        "reason": "released",
+        "delivered_bytes": 14422016,
+        "requested_bytes": 16384000,
+        "coverage_pct": 88.03,
+        "median_wall_us": 3073.52,
+        "min_wall_us": 3034.84,
+        "strategy": "sparse",
+        "record_visits": 4000,
+        "binary_comparisons": 12,
+        "locate_calls": 1,
+        "read_ops": 416,
+        "bytes_read": 14422016,
+        "runs_emitted": 416,
+        "holes_emitted": 479,
+        "elapsed_us": 3054.045
+      }
+    }
+  },
+  "point_reads": {
+    "all_filled": {
+      "ordered": {
+        "calls": 2000,
+        "filled_hits": 2000,
+        "hole_hits": 0,
+        "binary_comparisons": 23946,
+        "avg_comparisons_per_call": 11.973,
+        "record_visits": 2000,
+        "read_ops": 2000,
+        "median_wall_us_total": 4480.64,
+        "avg_wall_us_per_call": 2.24
+      },
+      "sparse": {
+        "calls": 2000,
+        "filled_hits": 2000,
+        "hole_hits": 0,
+        "binary_comparisons": 23946,
+        "avg_comparisons_per_call": 11.973,
+        "record_visits": 2000,
+        "read_ops": 2000,
+        "median_wall_us_total": 3979.18,
+        "avg_wall_us_per_call": 1.99
+      }
+    },
+    "scattered_pending": {
+      "ordered": {
+        "calls": 2000,
+        "filled_hits": 1738,
+        "hole_hits": 262,
+        "binary_comparisons": 23946,
+        "avg_comparisons_per_call": 11.973,
+        "record_visits": 2000,
+        "read_ops": 1738,
+        "median_wall_us_total": 4148.39,
+        "avg_wall_us_per_call": 2.074
+      },
+      "sparse": {
+        "calls": 2000,
+        "filled_hits": 1738,
+        "hole_hits": 262,
+        "binary_comparisons": 23946,
+        "avg_comparisons_per_call": 11.973,
+        "record_visits": 2000,
+        "read_ops": 1738,
+        "median_wall_us_total": 3981.6,
+        "avg_wall_us_per_call": 1.991
+      }
+    }
+  },
+  "scale": {
+    "early_hole": {
+      "ordered": [
+        {
+          "n_segments": 1000,
+          "total_mb": 3.91,
+          "reason": "pending",
+          "record_visits": 101,
+          "read_ops": 1,
+          "delivered_mb": 0.39,
+          "wall_us": 82.88
+        },
+        {
+          "n_segments": 4000,
+          "total_mb": 15.62,
+          "reason": "pending",
+          "record_visits": 401,
+          "read_ops": 1,
+          "delivered_mb": 1.56,
+          "wall_us": 370.72
+        },
+        {
+          "n_segments": 16000,
+          "total_mb": 62.5,
+          "reason": "pending",
+          "record_visits": 1601,
+          "read_ops": 1,
+          "delivered_mb": 6.25,
+          "wall_us": 1212.53
+        }
+      ],
+      "sparse": [
+        {
+          "n_segments": 1000,
+          "total_mb": 3.91,
+          "reason": "pending",
+          "record_visits": 1000,
+          "read_ops": 2,
+          "delivered_mb": 3.9,
+          "wall_us": 929.74
+        },
+        {
+          "n_segments": 4000,
+          "total_mb": 15.62,
+          "reason": "pending",
+          "record_visits": 4000,
+          "read_ops": 2,
+          "delivered_mb": 15.62,
+          "wall_us": 12313.56
+        },
+        {
+          "n_segments": 16000,
+          "total_mb": 62.5,
+          "reason": "pending",
+          "record_visits": 16000,
+          "read_ops": 2,
+          "delivered_mb": 62.5,
+          "wall_us": 76643.28
+        }
+      ]
+    },
+    "scattered_pending": {
+      "ordered": [
+        {
+          "n_segments": 1000,
+          "total_mb": 3.91,
+          "reason": "pending",
+          "record_visits": 2,
+          "read_ops": 1,
+          "delivered_mb": 0.0,
+          "wall_us": 12.87
+        },
+        {
+          "n_segments": 4000,
+          "total_mb": 15.62,
+          "reason": "pending",
+          "record_visits": 2,
+          "read_ops": 1,
+          "delivered_mb": 0.0,
+          "wall_us": 13.15
+        },
+        {
+          "n_segments": 16000,
+          "total_mb": 62.5,
+          "reason": "pending",
+          "record_visits": 2,
+          "read_ops": 1,
+          "delivered_mb": 0.0,
+          "wall_us": 15.49
+        }
+      ],
+      "sparse": [
+        {
+          "n_segments": 1000,
+          "total_mb": 3.91,
+          "reason": "pending",
+          "record_visits": 1000,
+          "read_ops": 113,
+          "delivered_mb": 3.41,
+          "wall_us": 1020.03
+        },
+        {
+          "n_segments": 4000,
+          "total_mb": 15.62,
+          "reason": "pending",
+          "record_visits": 4000,
+          "read_ops": 416,
+          "delivered_mb": 13.75,
+          "wall_us": 3083.21
+        },
+        {
+          "n_segments": 16000,
+          "total_mb": 62.5,
+          "reason": "pending",
+          "record_visits": 16000,
+          "read_ops": 1710,
+          "delivered_mb": 54.93,
+          "wall_us": 12828.61
+        }
+      ]
+    }
+  },
+  "complexity": {
+    "ordered_full_scan": "O(k) 顺序游标推进，k=第一个非 filled 段的位置；遇洞即停，无二分",
+    "sparse_full_scan": "O(log n + m)，m=请求区间内相交段数（含洞）；可绕洞交付",
+    "point_read_both": "O(log n) 二分定位 + O(1) 段读取"
+  }
+}

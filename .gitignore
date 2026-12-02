@@ -1,4 +1,11 @@
 
+# 本项目运行时状态目录（CLI/服务默认 --root ./sfdata；测试与演示用临时目录）
+sfdata/
+
+# Python
+__pycache__/
+*.pyc
+
 .env
 .env.*
 !.env.example

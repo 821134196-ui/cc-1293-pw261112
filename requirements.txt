@@ -1,0 +1,5 @@
+# 小文件服务仅使用 Python 3.11+ 标准库（unittest / http.server / urllib /
+# argparse / json / zlib / threading / concurrent.futures / os 等）。
+# 无需 pip 安装任何第三方依赖；运行测试与基准：
+#   python3 -m unittest discover -s tests -t .
+#   python3 bench/compare_read_cost.py
